@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms cacatua_loud_alerter_reentrancy_blocked
+#print axioms cacatua_loud_alerter_underpaid_rejected
+#print axioms cacatua_loud_alerter_zero_owner_rejected
+#print axioms cacatua_loud_alerter_mint_preserves_cap
+#print axioms cacatua_loud_alerter_mint_conserves_supply_diff
+end LeanVerify
